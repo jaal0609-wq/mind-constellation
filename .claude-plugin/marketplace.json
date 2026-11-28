@@ -1,0 +1,5 @@
+{
+  "name": "mind-constellation",
+  "owner": { "name": "Jose Aparicio" },
+  "plugins": [{ "name": "mind-constellation", "source": "./" }]
+}
